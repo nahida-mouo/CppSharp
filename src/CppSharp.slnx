@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CppSharp/CppSharp.vcxproj" Id="218c7ec6-4894-476a-93c0-44b0ec95b921" />
+</Solution>

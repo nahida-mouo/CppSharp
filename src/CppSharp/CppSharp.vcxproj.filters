@@ -1,0 +1,177 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\include">
+      <UniqueIdentifier>{4d088891-b604-4463-b08b-c1fbaf951085}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\include\CppSharp">
+      <UniqueIdentifier>{82dddc3c-6418-4967-b645-8e4104b95867}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\include\CppSharp\Collections">
+      <UniqueIdentifier>{f0653405-9195-484b-b6aa-04b1e6f97068}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\include\CppSharp\IO">
+      <UniqueIdentifier>{e4840ef2-82ee-41eb-ae2e-fe3ce120317e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\include\CppSharp\Net">
+      <UniqueIdentifier>{2f883beb-5efc-463d-8680-9fc323f7d316}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\include\CppSharp\Text">
+      <UniqueIdentifier>{21006809-9711-47fa-b04f-61ebac1c71dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CppSharp">
+      <UniqueIdentifier>{3f900ce4-8f04-4eac-8e0c-be7644859c10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CppSharp\Collections">
+      <UniqueIdentifier>{441052ce-db94-4160-83d0-a0fe038b8654}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CppSharp\IO">
+      <UniqueIdentifier>{2bf8dad9-1173-41b7-a6c1-fc8e522998d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CppSharp\Net">
+      <UniqueIdentifier>{999307bb-fab8-4e28-a542-990f3c893051}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CppSharp\Text">
+      <UniqueIdentifier>{dc3a221b-2fdc-4f43-83b2-5fbf2955715c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CppSharp\Exceptions">
+      <UniqueIdentifier>{5e52ec52-f12a-40b4-bd5f-cbf1b2f6e07e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\include\CppSharp\Exceptions">
+      <UniqueIdentifier>{d88e411f-ba2a-45f6-b93a-e6a2d8f2bd78}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CppSharp.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\IO\Stream.cpp">
+      <Filter>源文件\CppSharp\IO</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\IO\MemoryStream.cpp">
+      <Filter>源文件\CppSharp\IO</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Net\TcpListener.cpp">
+      <Filter>源文件\CppSharp\Net</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Net\NetworkStream.cpp">
+      <Filter>源文件\CppSharp\Net</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Net\TcpClient.cpp">
+      <Filter>源文件\CppSharp\Net</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Text\AString.cpp">
+      <Filter>源文件\CppSharp\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Text\String.cpp">
+      <Filter>源文件\CppSharp\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Console.cpp">
+      <Filter>源文件\CppSharp</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Converter.cpp">
+      <Filter>源文件\CppSharp</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Exceptions\Exception.cpp">
+      <Filter>源文件\CppSharp\Exceptions</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Exceptions\ArgumentException.cpp">
+      <Filter>源文件\CppSharp\Exceptions</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Exceptions\ArgumentNullException.cpp">
+      <Filter>源文件\CppSharp\Exceptions</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Exceptions\InvalidOperationException.cpp">
+      <Filter>源文件\CppSharp\Exceptions</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Exceptions\IOException.cpp">
+      <Filter>源文件\CppSharp\Exceptions</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Exceptions\NotSupportedException.cpp">
+      <Filter>源文件\CppSharp\Exceptions</Filter>
+    </ClCompile>
+    <ClCompile Include="include\CppSharp\Exceptions\ArgumentOutOfRangeException.cpp">
+      <Filter>源文件\CppSharp\Exceptions</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\CppSharp\Collections\List.h">
+      <Filter>头文件\include\CppSharp\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\IO\FileAccess.h">
+      <Filter>头文件\include\CppSharp\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\IO\MemoryStream.h">
+      <Filter>头文件\include\CppSharp\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\IO\SeekOrigin.h">
+      <Filter>头文件\include\CppSharp\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\IO\Stream.h">
+      <Filter>头文件\include\CppSharp\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Net\NetworkStream.h">
+      <Filter>头文件\include\CppSharp\Net</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Net\TcpClient.h">
+      <Filter>头文件\include\CppSharp\Net</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Net\TcpListener.h">
+      <Filter>头文件\include\CppSharp\Net</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Text\AString.h">
+      <Filter>头文件\include\CppSharp\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Text\String.h">
+      <Filter>头文件\include\CppSharp\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\SharpTypes.h">
+      <Filter>头文件\include\CppSharp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\CppSharp.h">
+      <Filter>头文件\include\CppSharp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Console.h">
+      <Filter>头文件\include\CppSharp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Converter.h">
+      <Filter>头文件\include\CppSharp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\ConsoleColor.h">
+      <Filter>头文件\include\CppSharp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Exceptions\ArgumentException.h">
+      <Filter>头文件\include\CppSharp\Exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Exceptions\ArgumentNullException.h">
+      <Filter>头文件\include\CppSharp\Exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Exceptions\ArgumentOutOfRangeException.h">
+      <Filter>头文件\include\CppSharp\Exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Exceptions\Exception.h">
+      <Filter>头文件\include\CppSharp\Exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Exceptions\InvalidOperationException.h">
+      <Filter>头文件\include\CppSharp\Exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Exceptions\IOException.h">
+      <Filter>头文件\include\CppSharp\Exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CppSharp\Exceptions\NotSupportedException.h">
+      <Filter>头文件\include\CppSharp\Exceptions</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
